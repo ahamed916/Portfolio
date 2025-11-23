@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Ahammed Basha | Portfolio</title>
+
+  <!-- Bootstrap & Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #00509e;
+      --secondary: #00b4d8;
+      --bg-dark: #0a192f;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+      background-color: #f8f9fa;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(8px);
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+    }
+    .nav-link:hover {
+      color: var(--secondary) !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80') 
+        no-repeat center center/cover;
+      color: #fff;
+      padding: 140px 0;
+      text-align: center;
+      position: relative;
+    }
+    .hero h1 {
+      font-weight: 700;
+      font-size: 3rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    .btn-custom {
+      background: var(--secondary);
+      color: #fff;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 10px 25px;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      background: #0096c7;
+      color: #fff;
+    }
+
+    /* Section Titles */
+    .section-title {
+      text-align: center;
+      margin: 60px 0 30px;
+      font-weight: 700;
+      color: var(--primary);
+      position: relative;
+    }
+    .section-title::after {
+      content: '';
+      width: 80px;
+      height: 3px;
+      background: var(--secondary);
+      display: block;
+      margin: 10px auto 0;
+    }
+
+    /* Cards */
+    .card {
+      border: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--bg-dark);
+      color: #fff;
+      text-align: center;
+      padding: 25px 0;
+      margin-top: 60px;
+    }
+    footer a {
+      color: var(--secondary);
+      text-decoration: none;
+    }
+
+    /* Typing text styling */
+    #typed-text {
+      color: var(--secondary);
+      font-weight: 600;
+      font-size: 2rem;
+      text-shadow: 0 0 10px rgba(0, 180, 216, 0.8), 0 0 20px rgba(0, 180, 216, 0.6);
+      animation: glowPulse 2s infinite alternate;
+    }
+
+    @keyframes glowPulse {
+      from {
+        text-shadow: 0 0 10px rgba(0, 180, 216, 0.6), 0 0 20px rgba(0, 180, 216, 0.3);
+      }
+      to {
+        text-shadow: 0 0 20px rgba(0, 180, 216, 0.9), 0 0 40px rgba(0, 180, 216, 0.7);
+      }
+    }
+
+    /* Hero image styling */
+    .hero-image {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">M. Ahammed Basha</a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse text-center" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero d-flex align-items-center justify-content-center flex-column text-center">
+    <div class="hero-content">
+      <img src="Profile.jpeg" alt="M. Ahammed Basha" class="hero-image">
+      <h1>Hello, I'm <span id="typed-text"></span></h1>
+      <p class="lead mt-3">Welcome to my portfolio!</p>
+      <a href="#contact" class="btn btn-custom mt-4">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="container">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="card p-3"><h5>.NET, C#, ASP.NET, .Net Core</h5><p>Building scalable web applications and APIs.</p></div></div>
+      <div class="col-md-4"><div class="card p-3"><h5>AWS Cloud</h5><p>EC2, S3, Lambda, RDS, CloudFormation for cloud automation and deployment.</p></div></div>
+      <div class="col-md-4"><div class="card p-3"><h5>SQL & Databases</h5><p>SQL Server, PostgreSQL, SSIS, SSRS – data management & reporting.</p></div></div>
+      <div class="col-md-4"><div class="card p-3"><h5>Automation</h5><p>UiPath for workflow and process automation.</p></div></div>
+      <div class="col-md-4"><div class="card p-3"><h5>Web Technologies</h5><p>HTML, CSS, JavaScript,<br>RESTful APIs.</p></div></div>
+      <div class="col-md-4"><div class="card p-3"><h5>Version Control</h5><p>Git, SVN – collaborative software development.</p></div></div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="container">
+    <h2 class="section-title">Professional Experience</h2>
+
+    <!-- Associate Software Engineer -->
+    <div class="card p-4 mb-3">
+      <h5>Associate Software Engineer | Cognizant (Oct 2025 – Present)</h5>
+      <ul>
+        <li>Architected, developed, and optimized scalable enterprise applications using C#, ASP.NET, and .NET Core, ensuring high performance and security across distributed systems.</li>
+        <li>Led on-premise to AWS cloud migration initiatives using EC2, S3, RDS, and VPC, achieving 25–30% cost optimization and enhanced system resilience.</li>
+        <li>Designed and deployed serverless workflows using AWS Lambda to enable event-driven automation and reduce infrastructure overhead.</li>
+        <li>Built and optimized CloudFormation templates for automated AWS provisioning, improving deployment consistency and reducing manual errors.</li>
+        <li>Developed robust ETL pipelines using SSIS integrated with business workflows to enable real-time analytics and seamless data flow.</li>
+        <li>Created dynamic SSRS dashboards and reports to support fast, data-driven decision-making for business stakeholders.</li>
+        <li>Implemented UiPath automation solutions, reducing manual efforts by up to 40% and accelerating high-volume processes.</li>
+        <li>Enhanced database performance through advanced SQL tuning, efficient PostgreSQL schema design, indexing, and optimized stored procedures.</li>
+        <li>Collaborated with DevOps and cloud engineering teams to streamline CI/CD pipelines for seamless deployment across environments.</li>
+        <li>Participated in Agile ceremonies, contributed to sprint planning, code reviews, and cross-functional design discussions.</li>
+      </ul>
+    </div>
+
+    <!-- Software Developer -->
+    <div class="card p-4 mb-3">
+      <h5>Software Developer | Cognizant (Sep 2023 – Sep 2025)</h5>
+      <ul>
+        <li>Developed and maintained scalable applications using C# and .NET Core with focus on modular architecture and secure coding practices.</li>
+        <li>Contributed to AWS migrations using EC2, S3, and RDS to enhance performance and simplify infrastructure management.</li>
+        <li>Automated repetitive operations using UiPath, improving accuracy and reducing manual workload.</li>
+        <li>Designed SQL queries, stored procedures, and optimized PostgreSQL structures for efficient reporting and data processing.</li>
+        <li>Utilized AWS Lambda for backend processing and asynchronous task handling to boost system responsiveness.</li>
+        <li>Collaborated with infrastructure teams on CloudFormation templates and ensured smooth deployment workflows.</li>
+        <li>Developed ETL workflows using SSIS and delivered insightful SSRS reports for business visibility.</li>
+        <li>Contributed to Agile-based development cycles by coordinating with QA and product teams to deliver quality features.</li>
+      </ul>
+    </div>
+
+    <!-- Junior Developer -->
+    <div class="card p-4">
+      <h5>Junior Developer | Cognizant (Aug 2022 – Sep 2023)</h5>
+      <ul>
+        <li>Assisted in building front-end and backend components using .NET technologies.</li>
+        <li>Optimized SQL queries for PostgreSQL and SQL Server to enhance overall system efficiency.</li>
+        <li>Integrated AWS services such as S3 and EC2, supporting high-availability and cost-effective deployments.</li>
+        <li>Participated in UiPath automation initiatives to reduce human error and accelerate business processes.</li>
+        <li>Supported development of SSIS packages and SSRS reports as part of data engineering operations.</li>
+        <li>Worked with cross-functional Agile teams to support development-to-QA workflows and release cycles.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card p-3">
+          <h5>Monthly Information System</h5>
+          <p>Web app using Django, HTML, CSS, and MySQL for student record management and academic tracking.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-3">
+          <h5>Hospital Finder Website</h5>
+          <p>Developed a responsive web application using HTML, CSS, JS, and PHP to locate nearby hospitals and access details.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="container">
+    <h2 class="section-title">Education & Certifications</h2>
+    <div class="card p-4 mb-3">
+      <h5>B-Tech in Computer Science and Engineering</h5>
+      <p>Jain Deemed-To-Be University | Sep 2018 – Jul 2022 | CGPA: 8.5/10</p>
+    </div>
+  <!-- 12th Std -->
+  <div class="card p-4 mb-3">
+    <h5>12th Std. | MPC</h5>
+    <p>
+      SRI CHAITANYA JUNIOR COLLEGE | 2018<br>
+      BOARD OF INTERMEDIATE EDUCATION, ANDHRA PRADESH | CGPA: 8.8/10
+    </p>
+  </div>
+
+  <!-- 10th Std -->
+  <div class="card p-4 mb-3">
+    <h5>10th Std.</h5>
+    <p>
+      SRI CHAITANYA TECHNO SCHOOL | 2016<br>
+      BOARD OF SECONDARY EDUCATION, ANDHRA PRADESH | CGPA: 9.5/10
+    </p>
+  </div>
+    <h6>Certifications:</h6>
+    <ul>
+      <li>AWS - Cloud Practitioner Certified</li>
+      <li>Github Copilo Certified</li>
+      <li>UDEMY - UiPath, DOTNET, AWS, .NET Core, SQL, PostGreSQL</li>
+      <li>Operating System – Google</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container text-center">
+    <h2 class="section-title">Contact</h2>
+    <p>Email: <a href="mailto:ahammedbasha916@gmail.com">ahammedbasha916@gmail.com</a></p>
+    <p>Phone: <a href="tel:9581409590">9581409590</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/m-ahammed" target="_blank">linkedin.com/in/m-ahammed</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 M. Ahammed Basha | Designed with ❤️ using Bootstrap</p>
+  </footer>
+
+  <!-- Bootstrap & Typed.js Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script>
+    // Collapse navbar on link click (mobile)
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', function() {
+        document.querySelector('.navbar-collapse').classList.remove('show');
+      });
+    });
+
+    // Typing Effect
+    const typed = new Typed("#typed-text", {
+      strings: [
+        "Software Engineer",
+        "Full Stack Developer",
+        ".NET Developer",
+        "Cloud Application Developer",
+        "Automation Specialist",
+        "Database Integration"
+      ],
+      typeSpeed: 80,
+      backSpeed: 50,
+      backDelay: 1500,
+      startDelay: 300,
+      loop: true,
+      showCursor: true,
+      cursorChar: "|",
+    });
+  </script>
+</body>
+</html>
